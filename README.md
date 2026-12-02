@@ -1,27 +1,27 @@
 # Habit Bandz UX Case Study
 
-#About the product
+# About the product
 
 Habit Bandz is a product designed to help users overcome compulsive urges through ‘urge surfing,’ a commonly used mindfulness technique in addiction treatment, Dialectical Behavior Therapy (DBT), and Acceptance and Commitment Therapy (ACT). The product combines session tracking via the app (patient side) and user dashboard (clinician side) with physical intervention using a vibrating wearable device. Alongside the wearable, patients can use the app to conduct urge surfing sessions and log their feelings for clinician monitoring. 
 
-#Problem Context
+# Problem Context
 
 Habit Bandz presents a unique problem when it comes to product design. The user is often cognitively overloaded at the moments the product is most needed. The target behavior can be automatic, stress-reactive, or only partially conscious, while the experience spans physical and digital surfaces. Moreover, the product serves both patients and clinicians, which have meaningfully different data and interaction needs.
 
-#What I did
+# What I did
 
 My job was to evaluate the usability of the app and wearable, the feasibility and logistics of running a study on the efficacy of the product, and to advise on the direction of the product as a tool for clinicians and researchers. 
 
 Alongside manual review, I used NLP techniques to analyze user interviews collected by the founder, created user personas based on clinically validated compulsive behavioral subtypes, and ran AI-Assisted Scenario Simulations to simulate persona behavior across five high-stress scenarios. 
 
-#Key Findings
+# Key Findings
 
 - Automatic or semi-automatic behavior frequently delayed intervention; Participants were often mid-behavior before awareness registered;  
 - Stress and cognitive overload amplified the need for immediate, low-friction response; multi-step interactions failed at the highest-value moments
 - Physical interruption was valued when fast and reliable; perceived latency eroded trust in the system
 - One subtype showed a distinct need for interpretable trend data, not just event logging, implying meaningfully different feature needs across subtypes
 
-#Product Implications and Recommendations 
+# Product Implications and Recommendations 
 
 1. Keep the wearable: The data pointed toward a physical interaction model prioritizing tactile feedback, minimal visual dependence, and low motor and cognitive burden. For CR and CS subtypes, every additional interaction step was a failure risk. The wearable bridges that gap between the app (software-side) and the physical world, provides that tactical feedback, and has a lower barrier to use than the app, making it valuable as an intervention during high-stress times.
    
@@ -33,7 +33,7 @@ Alongside manual review, I used NLP techniques to analyze user interviews collec
 
 
 
-#About this repository  
+# About this repository  
 
 This repository contains a public-safe portfolio version of a UX and product insight workflow for Habit Bandz, a behavioral health product spanning a wearable device, companion app, and clinician-facing dashboard.
 
